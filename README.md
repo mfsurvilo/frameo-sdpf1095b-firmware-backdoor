@@ -235,5 +235,10 @@ MalwareBazaar. Open an issue to request them.
 
 ## Disclosure status
 
-As of 2026-12-17, Frameo, the seller and Shadowserver have not yet been notified. This section will be updated as they
-are. Personal data from the device (photos, account data, device identifiers, the home network name) is not included.
+| Date | Reported to |
+| --- | --- |
+| 2026-12-17 | Frameo (security@frameo.com) |
+| 2026-12-17 | FBI Internet Crime Complaint Center (IC3) |
+
+No responses yet. This section will be updated as reports are made and answered. Personal data from the device
+(photos, account data, device identifiers, the home network name) is not included.
