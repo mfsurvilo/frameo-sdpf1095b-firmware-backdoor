@@ -1,0 +1,7 @@
+AES key (hex): 797292445CD83E009F85DB1F3242922D
+089wSFNl01RD936EYEyY… -> http://ycxrl.com/terminal/client/apiInfo
+089wSFNl01RD936EYEyY… -> http://ycxrl.com/terminal/client/plugreport
+089wSFNl01RD936EYEyY… -> http://ycxrl.com/terminal/client/eventReport
+089wSFNl01RD936EYEyY… -> http://ycxrl.com/terminal/client/eventinfo
+089wSFNl01RD936EYEyY… -> http://ycxrl.com//terminal/client/register
+nVGslL5Gbgj/UKNQMH8O… -> https://ycxrl.com/terminal/client/plugresult
